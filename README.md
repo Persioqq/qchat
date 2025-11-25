@@ -52,10 +52,14 @@ print(chat) # This will print all chat's messages!
 ### Output
 
 From those get_consecutive_array functions:
-    ['system', 'user', 'assistant', 'user', 'assistant']
-    ['Show the factorial of the number which the user will request.', '5', '120', 'Which is the result that you have just shown?', 'The factorial of 5 is 120.']
+
+```python
+['system', 'user', 'assistant', 'user', 'assistant']
+['Show the factorial of the number which the user will request.', '5', '120', 'Which is the result that you have just shown?', 'The factorial of 5 is 120.']
+```
 
 From the print(chat) functionality:
+
     System:
     
     Show the factorial of the number which the user will request.
