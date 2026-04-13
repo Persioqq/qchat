@@ -1,8 +1,8 @@
-from qchat import QChat
+from qchat import OpenAI
 
 print('Persioqq')
 
-chat = QChat('secret',
+chat = OpenAI('secret',
              'https://chat.maritaca.ai/api',
              'sabiazinho-3', 12000)
 
@@ -14,4 +14,9 @@ chat.complete()
 
 print(chat.get_consecutive_roles_array())
 print(chat.get_consecutive_messages_array())
+print(chat)
+
+chat.clean_context()
+chat.add_user_question('3')
+chat.complete()
 print(chat)
